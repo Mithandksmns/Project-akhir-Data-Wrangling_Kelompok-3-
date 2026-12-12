@@ -1,0 +1,326 @@
+city,city_ascii,lat,lng,country,iso2,iso3,admin_name,capital,population,id
+Jakarta,Jakarta,-6.1753,106.8269,Indonesia,ID,IDN,Jakarta,primary,33756000.0,1360771077
+Bandung,Bandung,-6.9218,107.6071,Indonesia,ID,IDN,Jawa Barat,admin,7203000.0,1360313023
+Surabaya,Surabaya,-7.2463,112.7378,Indonesia,ID,IDN,Jawa Timur,admin,6373373.0,1360484663
+Medan,Medan,3.5894,98.6739,Indonesia,ID,IDN,Sumatera Utara,admin,3632000.0,1360543171
+Lembok,Lembok,-8.6312,116.3176,Indonesia,ID,IDN,Nusa Tenggara Barat,,3352988.0,1360013261
+Bekasi,Bekasi,-6.2333,107.0,Indonesia,ID,IDN,Jawa Barat,,2381053.0,1360673840
+Depok,Depok,-6.405,106.8173,Indonesia,ID,IDN,Jawa Barat,,2330333.0,1360962899
+Tangerang,Tangerang,-6.1703,106.6403,Indonesia,ID,IDN,Banten,,2237006.0,1360002844
+Sangereng,Sangereng,-6.2889,106.7181,Indonesia,ID,IDN,Banten,,1644899.0,1360029147
+Semarang,Semarang,-6.99,110.4225,Indonesia,ID,IDN,Jawa Tengah,admin,1621384.0,1360745537
+Palembang,Palembang,-2.9833,104.7644,Indonesia,ID,IDN,Sumatera Selatan,admin,1535952.0,1360902897
+Makassar,Makassar,-5.1331,119.4136,Indonesia,ID,IDN,Sulawesi Selatan,admin,1338663.0,1360051337
+Denpasar,Denpasar,-8.6717,115.2339,Indonesia,ID,IDN,Bali,admin,1326000.0,1360848527
+Pekanbaru,Pekanbaru,0.5333,101.45,Indonesia,ID,IDN,Riau,admin,1285353.0,1360422679
+Bagam,Bagam,1.0299,104.095,Indonesia,ID,IDN,Kepulauan Riau,,1256610.0,1360405604
+Batam Centre,Batam Centre,1.13,104.0531,Indonesia,ID,IDN,Kepulauan Riau,,1196396.0,1360024213
+Malang,Malang,-7.9689,112.6327,Indonesia,ID,IDN,Jawa Timur,,1175282.0,1360141408
+Cilacap,Cilacap,-7.7167,109.017,Indonesia,ID,IDN,Jawa Tengah,minor,1174964.0,1360503809
+Bandar Lampung,Bandar Lampung,-5.4294,105.2625,Indonesia,ID,IDN,Lampung,admin,1166761.0,1360243491
+Bogor,Bogor,-6.5978,106.7993,Indonesia,ID,IDN,Jawa Barat,,982469.0,1360771925
+Padang,Padang,-0.9556,100.3606,Indonesia,ID,IDN,Sumatera Barat,admin,909040.0,1360900986
+Cikarang,Cikarang,-6.364,107.178,Indonesia,ID,IDN,Jawa Barat,minor,837469.0,1360355959
+Samarinda,Samarinda,-0.5022,117.1536,Indonesia,ID,IDN,Kalimantan Timur,admin,831460.0,1360684979
+Pontianak,Pontianak,-0.0833,109.3667,Indonesia,ID,IDN,Kalimantan Barat,admin,680880.0,1360992394
+Tasikmalaya,Tasikmalaya,-7.3258,108.2202,Indonesia,ID,IDN,Jawa Barat,,678027.0,1360027771
+Banjarmasin,Banjarmasin,-3.3144,114.5923,Indonesia,ID,IDN,Kalimantan Selatan,,662230.0,1360685223
+Serang,Serang,-6.12,106.1503,Indonesia,ID,IDN,Banten,admin,613356.0,1360329102
+Jambi,Jambi,-1.6288,103.6082,Indonesia,ID,IDN,Jambi,admin,612162.0,1360645580
+Balikpapan,Balikpapan,-1.1489,116.9031,Indonesia,ID,IDN,Kalimantan Timur,,598043.0,1360500922
+Cimahi,Cimahi,-6.88,107.5385,Indonesia,ID,IDN,Jawa Barat,,586580.0,1360181436
+Surakarta,Surakarta,-7.5667,110.8167,Indonesia,ID,IDN,Jawa Tengah,,552118.0,1360853933
+Kupang,Kupang,-10.1633,123.5778,Indonesia,ID,IDN,Nusa Tenggara Timur,admin,466632.0,1360696757
+Manado,Manado,1.4931,124.8413,Indonesia,ID,IDN,Sulawesi Utara,admin,461636.0,1360771278
+Manado Light,Manado Light,1.4858,124.8347,Indonesia,ID,IDN,Sulawesi Utara,,458582.0,1360843220
+Yogyakarta,Yogyakarta,-7.8005,110.3913,Indonesia,ID,IDN,Yogyakarta,admin,422732.0,1360384833
+Jayapura,Jayapura,-2.5333,140.7167,Indonesia,ID,IDN,Papua,admin,413283.0,1360517692
+Mataram,Mataram,-8.5833,116.1167,Indonesia,ID,IDN,Nusa Tenggara Barat,admin,408900.0,1360021952
+Pondokaren,Pondokaren,-6.2811,106.7019,Indonesia,ID,IDN,Banten,,392284.0,1360008284
+Cilegon,Cilegon,-6.0167,106.0167,Indonesia,ID,IDN,Banten,,387543.0,1360643410
+Ambon,Ambon,-3.6967,128.1783,Indonesia,ID,IDN,Maluku,admin,372249.0,1360756802
+Pasarkemis,Pasarkemis,-6.1703,106.53,Indonesia,ID,IDN,Banten,,362258.0,1360028667
+Bengkulu,Bengkulu,-3.7956,102.2592,Indonesia,ID,IDN,Bengkulu,admin,360495.0,1360191448
+Palu,Palu,-0.895,119.8594,Indonesia,ID,IDN,Sulawesi Tengah,admin,359350.0,1360518272
+Cirebon,Cirebon,-6.7397,108.553,Indonesia,ID,IDN,Jawa Barat,,341235.0,1360011375
+Kendari,Kendari,-3.9675,122.5947,Indonesia,ID,IDN,Sulawesi Tenggara,admin,331013.0,1360992102
+Sukabumi,Sukabumi,-6.932,106.9186,Indonesia,ID,IDN,Jawa Barat,,320970.0,1360447543
+Karawang,Karawang,-6.3125,107.295,Indonesia,ID,IDN,Jawa Barat,minor,307880.0,1360007357
+Jember,Jember,-8.1705,113.702,Indonesia,ID,IDN,Jawa Timur,minor,298585.0,1360316553
+Pekalongan,Pekalongan,-6.8883,109.6753,Indonesia,ID,IDN,Jawa Tengah,,298386.0,1360039434
+Sorong,Sorong,-0.8796,131.261,Indonesia,ID,IDN,,admin,295809.0,1360018780
+Cikupa,Cikupa,-6.2392,106.5222,Indonesia,ID,IDN,Jawa Barat,,289065.0,1360462500
+Mamuju,Mamuju,-2.6786,118.8933,Indonesia,ID,IDN,Sulawesi Barat,admin,278764.0,1360687242
+Pematangsiantar,Pematangsiantar,2.96,99.06,Indonesia,ID,IDN,Sumatera Utara,,278055.0,1360769496
+Tegal,Tegal,-6.8675,109.1375,Indonesia,ID,IDN,Jawa Tengah,,275789.0,1360035814
+Binjai,Binjai,3.6,98.4853,Indonesia,ID,IDN,Sumatera Utara,,269053.0,1360884608
+Dumai,Dumai,1.6667,101.45,Indonesia,ID,IDN,Riau,,264084.0,1360153292
+Cimanggis,Cimanggis,-6.3606,106.8483,Indonesia,ID,IDN,Jawa Barat,,252370.0,1360945721
+Kediri,Kediri,-7.8111,112.0047,Indonesia,ID,IDN,Jawa Timur,,252000.0,1360498846
+Palangkaraya,Palangkaraya,-2.21,113.92,Indonesia,ID,IDN,Kalimantan Tengah,admin,249434.0,1360268553
+Tanjung Morawa,Tanjung Morawa,3.531,98.798,Indonesia,ID,IDN,Sumatera Utara,,243585.0,1360038308
+Cibinong,Cibinong,-6.485,106.8419,Indonesia,ID,IDN,Jawa Barat,minor,241232.0,1360730847
+Ciputat,Ciputat,-6.3111,106.7619,Indonesia,ID,IDN,Banten,,239152.0,1360204080
+Banda Aceh,Banda Aceh,5.55,95.3175,Indonesia,ID,IDN,Aceh,admin,235305.0,1360353144
+Purwokerto,Purwokerto,-7.4256,109.2422,Indonesia,ID,IDN,Jawa Tengah,minor,233865.0,1360455408
+Singkawang,Singkawang,0.9,108.9833,Indonesia,ID,IDN,Kalimantan Barat,,230376.0,1360906363
+Padangsidempuan,Padangsidempuan,1.3667,99.2667,Indonesia,ID,IDN,Sumatera Utara,,225544.0,1360506609
+Probolinggo,Probolinggo,-7.75,113.2167,Indonesia,ID,IDN,Jawa Timur,,223159.0,1360138476
+Pangkalpinang,Pangkalpinang,-2.1,106.1,Indonesia,ID,IDN,Kepulauan Bangka Belitung,admin,218569.0,1360901919
+Bitung,Bitung,1.4472,125.1978,Indonesia,ID,IDN,Sulawesi Utara,,218520.0,1360695939
+Banjarbaru,Banjarbaru,-3.4389,114.8309,Indonesia,ID,IDN,Kalimantan Selatan,admin,216600.0,1360085654
+Curug,Curug,-6.2479,106.5636,Indonesia,ID,IDN,Jawa Barat,,215033.0,1360625815
+Lubuklinggau,Lubuklinggau,-3.2967,102.8617,Indonesia,ID,IDN,Sumatera Selatan,,208225.0,1360359449
+Ternate,Ternate,0.7833,127.3667,Indonesia,ID,IDN,Maluku Utara,,204215.0,1360041663
+Banjar,Banjar,-7.3667,108.5333,Indonesia,ID,IDN,Jawa Barat,minor,203417.0,1360289512
+Tanjungpinang,Tanjungpinang,0.9188,104.4554,Indonesia,ID,IDN,Kepulauan Riau,admin,203008.0,1360990589
+Madiun,Madiun,-7.63,111.5231,Indonesia,ID,IDN,Jawa Timur,,201733.0,1360921516
+Tarakan,Tarakan,3.3,117.6333,Indonesia,ID,IDN,Kalimantan Utara,,201635.0,1360080072
+Martapura,Martapura,-3.4167,114.85,Indonesia,ID,IDN,Kalimantan Selatan,minor,198239.0,1360139854
+Gorontalo,Gorontalo,0.5422,123.0614,Indonesia,ID,IDN,Gorontalo,admin,191897.0,1360408580
+Batu,Batu,-7.8672,112.5239,Indonesia,ID,IDN,Jawa Timur,,190184.0,1360427259
+Prabumulih,Prabumulih,-3.4328,104.2356,Indonesia,ID,IDN,Sumatera Selatan,minor,188082.0,1360148993
+Pasuruan,Pasuruan,-7.6406,112.9065,Indonesia,ID,IDN,Jawa Timur,,186262.0,1360084806
+Sumedang,Sumedang,-6.84,107.921,Indonesia,ID,IDN,Jawa Barat,,184293.0,1360564479
+Singosari,Singosari,-7.8924,112.6658,Indonesia,ID,IDN,Jawa Timur,,183415.0,1360458738
+Rantau Prapat,Rantau Prapat,2.3321,100.0521,Indonesia,ID,IDN,Sumatera Utara,minor,180540.0,1360981676
+Lhokseumawe,Lhokseumawe,5.18,97.1506,Indonesia,ID,IDN,Aceh,,180200.0,1360418625
+Palopo,Palopo,-3.0,120.2,Indonesia,ID,IDN,Sulawesi Selatan,,180130.0,1360740288
+Purwakarta,Purwakarta,-6.54,107.44,Indonesia,ID,IDN,Jawa Barat,minor,179233.0,1360967092
+Cianjur,Cianjur,-6.8222,107.1394,Indonesia,ID,IDN,Jawa Barat,minor,178798.0,1360633374
+Padalarang,Padalarang,-6.8447,107.4656,Indonesia,ID,IDN,Jawa Barat,,178743.0,1360652847
+Langsa,Langsa,4.4667,97.95,Indonesia,ID,IDN,Aceh,,178334.0,1360337304
+Petarukan,Petarukan,-6.8951,109.4575,Indonesia,ID,IDN,Jawa Tengah,,178127.0,1360979518
+Salatiga,Salatiga,-7.3389,110.5022,Indonesia,ID,IDN,Jawa Tengah,,175288.0,1360271289
+Beji,Beji,-6.3704,106.8176,Indonesia,ID,IDN,Jawa Barat,,171660.0,1360401131
+Tebingtinggi,Tebingtinggi,3.3283,99.1625,Indonesia,ID,IDN,Sumatera Utara,,169786.0,1360386781
+Tigaraksa,Tigaraksa,-6.2892,106.4883,Indonesia,ID,IDN,Banten,,167487.0,1360755390
+Teluknaga,Teluknaga,-6.0989,106.6381,Indonesia,ID,IDN,Banten,,167058.0,1360011332
+Sampit,Sampit,-2.5325,112.9564,Indonesia,ID,IDN,Kalimantan Tengah,minor,166773.0,1360020231
+Ungaran,Ungaran,-7.1333,110.4043,Indonesia,ID,IDN,Jawa Tengah,minor,166425.0,1360790134
+Tanjungbalai,Tanjungbalai,2.9667,99.8,Indonesia,ID,IDN,Sumatera Utara,,165763.0,1360992709
+Metro,Metro,-5.1167,105.3,Indonesia,ID,IDN,Lampung,,161799.0,1360659228
+Bontang,Bontang,0.1333,117.5,Indonesia,ID,IDN,Kalimantan Timur,,161413.0,1360692406
+Sawangan,Sawangan,-6.4086,106.7647,Indonesia,ID,IDN,Jawa Barat,,159613.0,1360017411
+Singaraja,Singaraja,-8.1167,115.0833,Indonesia,ID,IDN,Bali,minor,153930.0,1360426282
+Baubau,Baubau,-5.4622,122.6058,Indonesia,ID,IDN,Sulawesi Tenggara,,152143.0,1360789994
+Kisaran,Kisaran,2.985,99.619,Indonesia,ID,IDN,Sumatera Utara,minor,151492.0,1360782288
+Nenang,Nenang,-1.2848,116.749,Indonesia,ID,IDN,Kalimantan Timur,,147430.0,1360029871
+Rangkasbitung,Rangkasbitung,-6.3667,106.25,Indonesia,ID,IDN,Banten,minor,144733.0,1360558850
+Subang,Subang,-6.5575,107.758,Indonesia,ID,IDN,Jawa Barat,minor,144658.0,1360943203
+Tinipuka,Tinipuka,-4.5485,136.8895,Indonesia,ID,IDN,Papua,,142909.0,1360525797
+Batang,Batang,-6.9069,109.7278,Indonesia,ID,IDN,Jawa Tengah,minor,139492.0,1360024582
+Gunungsitoli,Gunungsitoli,1.1167,97.5667,Indonesia,ID,IDN,Sumatera Utara,minor,137104.0,1360175198
+Bima,Bima,-8.4667,118.717,Indonesia,ID,IDN,Nusa Tenggara Barat,,136492.0,1360521866
+Manokwari,Manokwari,-0.8667,134.0833,Indonesia,ID,IDN,Papua Barat,admin,136302.0,1360451991
+Pageralam,Pageralam,-4.0217,103.2522,Indonesia,ID,IDN,Sumatera Selatan,minor,136244.0,1360027360
+Baleraja,Baleraja,-6.1913,106.4663,Indonesia,ID,IDN,Jawa Barat,,134696.0,1360384725
+Gubeng,Gubeng,-7.2733,112.7489,Indonesia,ID,IDN,Jawa Timur,,132382.0,1360012184
+Blitar,Blitar,-8.1,112.1667,Indonesia,ID,IDN,Jawa Timur,,132018.0,1360011677
+Garut,Garut,-7.2167,107.9,Indonesia,ID,IDN,Jawa Barat,minor,131809.0,1360030509
+Mojokerto,Mojokerto,-7.4722,112.4336,Indonesia,ID,IDN,Jawa Timur,,130196.0,1360053101
+Parepare,Parepare,-4.0167,119.6236,Indonesia,ID,IDN,Sulawesi Selatan,,129542.0,1360021476
+Payakumbuh,Payakumbuh,-0.2244,100.6325,Indonesia,ID,IDN,Sumatera Barat,,125608.0,1360091636
+Magelang,Magelang,-7.4706,110.2178,Indonesia,ID,IDN,Jawa Tengah,,124912.0,1360065728
+Pelabuhanratu,Pelabuhanratu,-6.9833,106.55,Indonesia,ID,IDN,Jawa Barat,minor,124596.0,1360747715
+Sepatan,Sepatan,-6.1143,106.5784,Indonesia,ID,IDN,Banten,,123047.0,1360668571
+Pati,Pati,-6.7559,111.038,Indonesia,ID,IDN,Jawa Tengah,minor,122785.0,1360407556
+Leuwiliang,Leuwiliang,-6.6322,106.6117,Indonesia,ID,IDN,Jawa Barat,,122352.0,1360771785
+Soasio,Soasio,0.6864,127.4108,Indonesia,ID,IDN,Maluku Utara,,121952.0,1360827216
+Tarogong,Tarogong,-7.1928,107.8908,Indonesia,ID,IDN,Jawa Barat,minor,121219.0,1360293005
+Kotamobagu,Kotamobagu,0.7333,124.3167,Indonesia,ID,IDN,Sulawesi Utara,,120597.0,1360015626
+Soreang,Soreang,-7.0274,107.5263,Indonesia,ID,IDN,Jawa Barat,minor,119112.0,1360684486
+Tenggarong,Tenggarong,0.4,116.9667,Indonesia,ID,IDN,Kalimantan Timur,minor,117308.0,1360391631
+Kuningan,Kuningan,-6.9833,108.4833,Indonesia,ID,IDN,Jawa Barat,minor,116862.0,1360454767
+Rawajaya,Rawajaya,-7.58,108.8828,Indonesia,ID,IDN,Jawa Tengah,,114869.0,1360338385
+Bukittinggi,Bukittinggi,-0.3097,100.3753,Indonesia,ID,IDN,Sumatera Barat,,113326.0,1360552560
+Lawang,Lawang,-7.8419,112.7058,Indonesia,ID,IDN,Jawa Timur,,111844.0,1360944516
+Demak,Demak,-6.8908,110.6394,Indonesia,ID,IDN,Jawa Tengah,minor,110165.0,1360060491
+Banyuwangi,Banyuwangi,-8.2186,114.3669,Indonesia,ID,IDN,Jawa Timur,minor,108617.0,1360008480
+Paal Merah Satu,Paal Merah Satu,-1.6316,103.654,Indonesia,ID,IDN,Jambi,,108182.0,1360029878
+Indramayu,Indramayu,-6.3264,108.32,Indonesia,ID,IDN,Jawa Barat,minor,106390.0,1360004807
+Raba,Raba,-8.4614,118.747,Indonesia,ID,IDN,Nusa Tenggara Barat,minor,106101.0,1360014952
+Pangkalan Bun,Pangkalan Bun,-2.6833,111.617,Indonesia,ID,IDN,Kalimantan Tengah,minor,105514.0,1360031431
+Tanjungpandan,Tanjungpandan,-2.7337,107.6466,Indonesia,ID,IDN,Kepulauan Bangka Belitung,minor,103062.0,1360732632
+Sumber,Sumber,-6.7543,108.4859,Indonesia,ID,IDN,Jawa Barat,minor,102973.0,1360755961
+Ciamis,Ciamis,-7.3333,108.35,Indonesia,ID,IDN,Jawa Barat,minor,102059.0,1360022009
+Nabire,Nabire,-3.3639,135.5022,Indonesia,ID,IDN,Papua,admin,101645.0,1360322221
+Cinere,Cinere,-6.3348,106.7859,Indonesia,ID,IDN,Jawa Barat,,101600.0,1360008330
+Sungai Penuh,Sungai Penuh,-2.0636,101.3961,Indonesia,ID,IDN,Jambi,,101325.0,1360337679
+Merauke,Merauke,-8.4667,140.3333,Indonesia,ID,IDN,Papua,admin,101022.0,1360904439
+Sungailiat,Sungailiat,-1.8561,106.119,Indonesia,ID,IDN,Kepulauan Bangka Belitung,minor,100750.0,1360351006
+Pancur Batu,Pancur Batu,3.5,98.5667,Indonesia,ID,IDN,Sumatera Utara,,100392.0,1360021847
+Negara,Negara,-8.3569,114.6169,Indonesia,ID,IDN,Bali,minor,100074.0,1360575020
+Tomohon,Tomohon,1.3244,124.8225,Indonesia,ID,IDN,Sulawesi Utara,minor,96411.0,1360014714
+Lubuk Pakam,Lubuk Pakam,3.5667,98.8667,Indonesia,ID,IDN,Sumatera Utara,minor,96038.0,1360021144
+Sibolga,Sibolga,1.7425,98.7792,Indonesia,ID,IDN,Sumatera Utara,,94971.0,1360021193
+Simeulu,Simeulu,2.608,95.934,Indonesia,ID,IDN,Aceh,,93762.0,1360154104
+Pamekasan,Pamekasan,-7.1553,113.4739,Indonesia,ID,IDN,Jawa Timur,minor,92523.0,1360165118
+Tatakan,Tatakan,-6.1072,106.1183,Indonesia,ID,IDN,Banten,,92361.0,1360853285
+Bangkalan,Bangkalan,-7.0253,112.7519,Indonesia,ID,IDN,Jawa Timur,minor,89550.0,1360714643
+Ende,Ende,-8.8333,121.65,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,89519.0,1360796329
+Tuban,Tuban,-6.9,112.05,Indonesia,ID,IDN,Jawa Timur,minor,88025.0,1360482232
+Wonosari,Wonosari,-7.964,110.6082,Indonesia,ID,IDN,Yogyakarta,minor,87454.0,1360744557
+Karanganyar,Karanganyar,-7.6033,110.9778,Indonesia,ID,IDN,Jawa Tengah,minor,86402.0,1360194209
+Cisauk,Cisauk,-6.3333,106.65,Indonesia,ID,IDN,Banten,,86205.0,1360929502
+Jepara,Jepara,-6.5736,110.6758,Indonesia,ID,IDN,Jawa Tengah,minor,85970.0,1360703818
+Bangil,Bangil,-7.5978,112.7846,Indonesia,ID,IDN,Jawa Timur,minor,85504.0,1360140527
+Pariaman,Pariaman,-0.6261,100.1206,Indonesia,ID,IDN,Sumatera Barat,minor,85485.0,1360811086
+Sumenep,Sumenep,-7.0115,113.8604,Indonesia,ID,IDN,Jawa Timur,minor,84656.0,1360439354
+Sentani,Sentani,-2.5667,140.5167,Indonesia,ID,IDN,Papua,minor,84602.0,1360670830
+Mandiraja Kulon,Mandiraja Kulon,-7.453,109.5214,Indonesia,ID,IDN,Jawa Tengah,,83462.0,1360018564
+Tual,Tual,-5.6426,132.743,Indonesia,ID,IDN,Maluku,,82955.0,1360221504
+Watampone,Watampone,-4.5386,120.3297,Indonesia,ID,IDN,Sulawesi Selatan,minor,81629.0,1360956480
+Majene,Majene,-3.5481,118.9594,Indonesia,ID,IDN,Sulawesi Barat,minor,81181.0,1360498576
+Maumere,Maumere,-8.6167,122.2,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,79515.0,1360776014
+Subulussalam,Subulussalam,2.6422,98.0042,Indonesia,ID,IDN,Aceh,,78801.0,1360306114
+Ketapang,Ketapang,-1.85,109.9833,Indonesia,ID,IDN,Kalimantan Barat,minor,77765.0,1360864937
+Singaparna,Singaparna,-7.3681,108.1172,Indonesia,ID,IDN,Jawa Barat,minor,77207.0,1360770818
+Ubud,Ubud,-8.507,115.262,Indonesia,ID,IDN,Bali,,74800.0,1360332409
+Majalengka,Majalengka,-6.8365,108.2273,Indonesia,ID,IDN,Jawa Barat,minor,74107.0,1360611152
+Bagan Si Api-api,Bagan Si Api-api,2.1667,100.8167,Indonesia,ID,IDN,Riau,minor,73360.0,1360940689
+Mangupura,Mangupura,-8.6028,115.1786,Indonesia,ID,IDN,Bali,minor,73092.0,1360029218
+Waingapu,Waingapu,-9.65,120.2667,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,71218.0,1360882365
+Raha,Raha,-4.8311,122.7239,Indonesia,ID,IDN,Sulawesi Tenggara,minor,69980.0,1360221477
+Raha Tiga,Raha Tiga,-4.8271,122.7229,Indonesia,ID,IDN,Sulawesi Tenggara,,69980.0,1360037142
+Duren Sawit,Duren Sawit,-6.2352,106.9159,Indonesia,ID,IDN,Jakarta,,69517.0,1360651919
+Sigli,Sigli,5.3844,95.9594,Indonesia,ID,IDN,Aceh,minor,68987.0,1360740276
+Solok,Solok,-0.7883,100.6542,Indonesia,ID,IDN,Sumatera Barat,,68602.0,1360178406
+Tanjung Selor,Tanjung Selor,2.8358,117.3927,Indonesia,ID,IDN,Kalimantan Utara,admin,67837.0,1360029270
+Ruteng,Ruteng,-8.6127,120.4626,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,67813.0,1360084520
+Selat Panjang,Selat Panjang,1.0,102.71,Indonesia,ID,IDN,Riau,minor,66400.0,1360798014
+Bengkalis,Bengkalis,1.4897,102.0797,Indonesia,ID,IDN,Riau,minor,66211.0,1360245964
+Kresek,Kresek,-6.1314,106.38,Indonesia,ID,IDN,Banten,,66207.0,1360535530
+Lahat,Lahat,-3.7851,103.5428,Indonesia,ID,IDN,Sumatera Selatan,minor,65906.0,1360094721
+Toboali,Toboali,-3.0,106.5,Indonesia,ID,IDN,Kepulauan Bangka Belitung,,65138.0,1360078937
+Ambarawa,Ambarawa,-7.2667,110.4,Indonesia,ID,IDN,Jawa Tengah,,65096.0,1360693146
+Sumbawa Besar,Sumbawa Besar,-8.5,117.4167,Indonesia,ID,IDN,Nusa Tenggara Barat,minor,64936.0,1360601862
+Meulaboh,Meulaboh,4.1333,96.1167,Indonesia,ID,IDN,Aceh,minor,64646.0,1360010778
+Kronjo,Kronjo,-6.0667,106.4167,Indonesia,ID,IDN,Banten,,62317.0,1360000841
+Sawahlunto,Sawahlunto,-0.6828,100.7783,Indonesia,ID,IDN,Sumatera Barat,,61427.0,1360188622
+Taliwang,Taliwang,-8.7335,116.8666,Indonesia,ID,IDN,Nusa Tenggara Barat,minor,60205.0,1360014762
+Harapanindah,Harapanindah,-6.1821,106.9731,Indonesia,ID,IDN,Jawa Barat,,60000.0,1360071553
+Dompu,Dompu,-8.475,118.4833,Indonesia,ID,IDN,Nusa Tenggara Barat,minor,58304.0,1360208134
+Kotabumi,Kotabumi,-4.8239,104.8894,Indonesia,ID,IDN,Lampung,minor,58049.0,1360396080
+Purbalingga,Purbalingga,-7.3983,109.3897,Indonesia,ID,IDN,Jawa Tengah,minor,56930.0,1360031115
+Barabai,Barabai,-2.5833,115.3833,Indonesia,ID,IDN,Kalimantan Selatan,minor,55956.0,1360007824
+Kuala Kapuas,Kuala Kapuas,-3.0091,114.3876,Indonesia,ID,IDN,Kalimantan Tengah,minor,55573.0,1360858401
+Siabu,Siabu,1.026,99.527,Indonesia,ID,IDN,Sumatera Utara,minor,55102.0,1360248006
+Karak,Karak,-0.5347,101.5665,Indonesia,ID,IDN,Riau,,54381.0,1360126272
+Pemangkat,Pemangkat,1.1768,108.9624,Indonesia,ID,IDN,Kalimantan Barat,,54259.0,1360279205
+Lubuk Sikaping,Lubuk Sikaping,0.15,100.167,Indonesia,ID,IDN,Sumatera Barat,minor,53150.0,1360776561
+Padangpanjang,Padangpanjang,-0.4644,100.4008,Indonesia,ID,IDN,Sumatera Barat,,52422.0,1360231049
+Serui,Serui,-1.8817,136.2431,Indonesia,ID,IDN,Papua,minor,52044.0,1360061109
+Menggala,Menggala,-4.5395,105.3104,Indonesia,ID,IDN,Lampung,minor,51574.0,1360247711
+Gombong,Gombong,-7.6053,109.5152,Indonesia,ID,IDN,Jawa Tengah,,50950.0,1360408971
+Kandangan,Kandangan,-2.784,115.2655,Indonesia,ID,IDN,Kalimantan Selatan,minor,50691.0,1360314802
+Wonopringgo,Wonopringgo,-6.9875,109.6275,Indonesia,ID,IDN,Jawa Tengah,,50671.0,1360320617
+Amahai,Amahai,-3.3331,128.919,Indonesia,ID,IDN,Maluku,minor,50478.0,1360767250
+Kefamenanu,Kefamenanu,-9.4467,124.4781,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,49673.0,1360755918
+Tunglangan,Tunglangan,-8.4167,115.3,Indonesia,ID,IDN,Bali,,48740.0,1360405152
+Berastagi,Berastagi,3.1833,98.5167,Indonesia,ID,IDN,Sumatera Utara,,48244.0,1360817903
+Luwuk,Luwuk,-0.9525,122.7883,Indonesia,ID,IDN,Sulawesi Tengah,minor,47778.0,1360727028
+Poso,Poso,-1.3786,120.7624,Indonesia,ID,IDN,Sulawesi Tengah,minor,47592.0,1360727615
+Karangbaru,Karangbaru,4.35,98.0333,Indonesia,ID,IDN,Aceh,minor,46861.0,1360976601
+Muara Teweh,Muara Teweh,-0.9,114.983,Indonesia,ID,IDN,Kalimantan Tengah,minor,46652.0,1360980558
+Jambe,Jambe,-6.316,106.4853,Indonesia,ID,IDN,Banten,,45488.0,1360420986
+Parigi,Parigi,-7.6947,108.4919,Indonesia,ID,IDN,Jawa Barat,minor,44857.0,1360904302
+Barru,Barru,-4.4242,119.6886,Indonesia,ID,IDN,Sulawesi Selatan,minor,44817.0,1360568258
+Pemangkat,Pemangkat,-1.1003,109.8902,Indonesia,ID,IDN,Kalimantan Barat,,44783.0,1360421520
+Tarutung,Tarutung,2.0167,98.9667,Indonesia,ID,IDN,Sumatera Utara,minor,44523.0,1360333240
+Kaimana,Kaimana,-3.665,133.7619,Indonesia,ID,IDN,Papua Barat,minor,44332.0,1360777936
+Cimerak,Cimerak,-7.7664,108.3814,Indonesia,ID,IDN,Jawa Barat,minor,43500.0,1360250961
+Leramatang,Leramatang,-8.353,123.594,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,43159.0,1360546099
+Rantepao,Rantepao,-2.969,119.9,Indonesia,ID,IDN,Sulawesi Selatan,minor,43123.0,1360797389
+Betun,Betun,-9.5672,124.9075,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,42329.0,1360175629
+Soe,Soe,-9.8605,124.2771,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,42022.0,1360125783
+Wamena,Wamena,-4.0975,138.9511,Indonesia,ID,IDN,Papua,admin,41844.0,1360024872
+Larantuka,Larantuka,-8.3417,122.9758,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,41664.0,1360493926
+Kualaserba,Kualaserba,4.2333,97.8667,Indonesia,ID,IDN,Aceh,,41622.0,1360306823
+Amuntai,Amuntai,-2.4177,115.2494,Indonesia,ID,IDN,Kalimantan Selatan,minor,41554.0,1360306329
+Bangkinang,Bangkinang,0.33,101.033,Indonesia,ID,IDN,Riau,minor,40451.0,1360571456
+Ampana,Ampana,-0.8667,121.5833,Indonesia,ID,IDN,Sulawesi Tengah,minor,40299.0,1360217456
+Paleng,Paleng,-1.3604,123.3894,Indonesia,ID,IDN,Sulawesi Tengah,,40000.0,1360144781
+Masamba,Masamba,-2.5531,120.3275,Indonesia,ID,IDN,Sulawesi Selatan,minor,39266.0,1360929880
+Pande,Pande,-8.684,115.2264,Indonesia,ID,IDN,Bali,,39223.0,1360521210
+Manggar,Manggar,-2.89,108.27,Indonesia,ID,IDN,Kepulauan Bangka Belitung,minor,39135.0,1360793335
+Cakung,Cakung,-6.2138,106.9473,Indonesia,ID,IDN,Jakarta,,39126.0,1360997891
+Mantingan,Mantingan,-7.3682,111.1644,Indonesia,ID,IDN,Jawa Tengah,,38123.0,1360342191
+Sabang,Sabang,5.8931,95.32,Indonesia,ID,IDN,Aceh,,38077.0,1360742506
+Namlea,Namlea,-3.2625,127.1005,Indonesia,ID,IDN,Maluku,minor,37869.0,1360926873
+Bayur,Bayur,-0.261,100.222,Indonesia,ID,IDN,Sumatera Barat,,37368.0,1360540790
+Bungku,Bungku,-2.5333,121.9667,Indonesia,ID,IDN,Sulawesi Tengah,minor,36385.0,1360661164
+Pangururan,Pangururan,2.6075,98.6959,Indonesia,ID,IDN,Sumatera Utara,minor,36218.0,1360440190
+Tambolaka,Tambolaka,-9.4333,119.233,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,35790.0,1360753806
+Sungaiselam,Sungaiselam,-2.3839,105.98,Indonesia,ID,IDN,Kepulauan Bangka Belitung,,35495.0,1360317432
+Tahuna,Tahuna,3.6364,125.4636,Indonesia,ID,IDN,Sulawesi Utara,minor,35307.0,1360805845
+Praya,Praya,-8.7054,116.2704,Indonesia,ID,IDN,Nusa Tenggara Barat,minor,35183.0,1360664646
+Bintuni,Bintuni,-2.1167,133.5333,Indonesia,ID,IDN,Papua Barat,minor,34192.0,1360482675
+Keluang,Keluang,-2.608,103.91,Indonesia,ID,IDN,Sumatera Selatan,,33543.0,1360846078
+Sukadana,Sukadana,-1.25,109.95,Indonesia,ID,IDN,Kalimantan Barat,minor,33145.0,1360416746
+Saparua,Saparua,-3.5542,128.6667,Indonesia,ID,IDN,Maluku,minor,32475.0,1360081288
+Sendawar,Sendawar,-0.2167,115.7833,Indonesia,ID,IDN,Sumatera Utara,,32438.0,1360006405
+Airmadidi,Airmadidi,1.3989,124.9467,Indonesia,ID,IDN,Sulawesi Utara,minor,31446.0,1360792086
+Lewoleba,Lewoleba,-8.3833,123.4,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,30151.0,1360652469
+Kulat,Kulat,-8.8243,115.0983,Indonesia,ID,IDN,Bali,,30012.0,1360003468
+Sawu,Sawu,-10.5422,121.8467,Indonesia,ID,IDN,Nusa Tenggara Timur,,30000.0,1360010827
+Bengkunat,Bengkunat,-5.6167,104.35,Indonesia,ID,IDN,Lampung,,29865.0,1360771703
+Waikabubak,Waikabubak,-9.6431,119.4378,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,28564.0,1360399705
+Rappang,Rappang,-3.8447,119.821,Indonesia,ID,IDN,Sulawesi Selatan,minor,27116.0,1360002024
+Curup,Curup,-3.4679,102.5237,Indonesia,ID,IDN,Bengkulu,minor,27093.0,1360612626
+Luhu,Luhu,-3.4572,127.9536,Indonesia,ID,IDN,Maluku,,26709.0,1360002404
+Atambua,Atambua,-9.1061,124.8925,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,26396.0,1360853693
+Semarapura,Semarapura,-8.5353,115.4036,Indonesia,ID,IDN,Bali,minor,26269.0,1360671953
+Benua Baru,Benua Baru,0.9781,118.0286,Indonesia,ID,IDN,Kalimantan Timur,minor,26131.0,1360503352
+Tegalbuleud,Tegalbuleud,-7.4231,106.719,Indonesia,ID,IDN,Jawa Barat,,25000.0,1360719911
+Saumlaki,Saumlaki,-7.975,131.3075,Indonesia,ID,IDN,Maluku,minor,24053.0,1360861988
+Jimbarancarik,Jimbarancarik,-8.7694,115.1739,Indonesia,ID,IDN,Bali,,23205.0,1360882115
+Tembagapura,Tembagapura,-4.1428,137.091,Indonesia,ID,IDN,Papua,minor,23022.0,1360289992
+Blangmangat,Blangmangat,5.1159,97.1734,Indonesia,ID,IDN,Aceh,,22850.0,1360562688
+Tapaktuan,Tapaktuan,3.2833,97.2333,Indonesia,ID,IDN,Aceh,,22352.0,1360203588
+Puruk Cahu,Puruk Cahu,-0.6383,114.5678,Indonesia,ID,IDN,Kalimantan Tengah,minor,21781.0,1360025620
+Muara Bungo,Muara Bungo,-1.4813,102.1183,Indonesia,ID,IDN,Jambi,minor,21600.0,1360515716
+Teminabuan,Teminabuan,-1.4406,132.0122,Indonesia,ID,IDN,,minor,20648.0,1360620056
+Kuala Pembuang,Kuala Pembuang,-3.3871,112.5434,Indonesia,ID,IDN,Kalimantan Tengah,minor,20413.0,1360736097
+Sanana,Sanana,-2.2,125.9167,Indonesia,ID,IDN,Maluku Utara,minor,20000.0,1360020915
+Kalabahi,Kalabahi,-8.2167,124.5167,Indonesia,ID,IDN,Nusa Tenggara Timur,minor,19210.0,1360839467
+Kasongan,Kasongan,-1.8959,113.3878,Indonesia,ID,IDN,Kalimantan Tengah,,18572.0,1360902352
+Ransiki,Ransiki,-1.5019,134.1711,Indonesia,ID,IDN,Papua Barat,minor,18303.0,1360755420
+Fakfak,Fakfak,-2.93,132.3031,Indonesia,ID,IDN,Papua Barat,minor,17718.0,1360400295
+Buntok,Buntok,-1.719,114.8448,Indonesia,ID,IDN,Kalimantan Tengah,minor,16774.0,1360010323
+Piru,Piru,-3.0811,128.1411,Indonesia,ID,IDN,Maluku,minor,16368.0,1360998768
+Pajo,Pajo,-8.6417,118.4833,Indonesia,ID,IDN,Nusa Tenggara Timur,,16061.0,1360777434
+Melonguane,Melonguane,4.0045,126.6827,Indonesia,ID,IDN,Sulawesi Utara,minor,15670.0,1360210043
+Cipanas,Cipanas,-6.7353,107.0381,Indonesia,ID,IDN,Jawa Barat,,15435.0,1360915257
+Tobelo,Tobelo,1.7319,128.0078,Indonesia,ID,IDN,Maluku Utara,minor,15000.0,1360613851
+Painan,Painan,-1.3511,100.5756,Indonesia,ID,IDN,Sumatera Barat,minor,14425.0,1360654433
+Sungai Guntung,Sungai Guntung,0.2956,103.6114,Indonesia,ID,IDN,Riau,,14088.0,1360986029
+Kuala Kurun,Kuala Kurun,-1.1016,113.8664,Indonesia,ID,IDN,Kalimantan Tengah,,12870.0,1360003464
+Perigi Dua,Perigi Dua,-6.2656,106.6969,Indonesia,ID,IDN,Banten,,12859.0,1360121501
+Putussibau,Putussibau,0.85,112.9167,Indonesia,ID,IDN,Kalimantan Barat,minor,12459.0,1360803364
+Ban,Ban,-8.2814,115.4814,Indonesia,ID,IDN,Bali,,11858.0,1360520678
+Sonosari,Sonosari,-7.955,110.2517,Indonesia,ID,IDN,Yogyakarta,,11807.0,1360754867
+Kehen,Kehen,-8.5477,115.2854,Indonesia,ID,IDN,Bali,,11779.0,1360573405
+Wukisari,Wukisari,-7.6579,110.4438,Indonesia,ID,IDN,Jawa Tengah,,11500.0,1360645508
+Parapat,Parapat,2.6578,98.9392,Indonesia,ID,IDN,Sumatera Utara,minor,11285.0,1360586239
+Tentena,Tentena,-1.7822,120.6494,Indonesia,ID,IDN,Sulawesi Tengah,minor,11233.0,1360336165
+Tibubeneng,Tibubeneng,-8.6461,115.1503,Indonesia,ID,IDN,Bali,,10919.0,1360364927
+Karimunjawa,Karimunjawa,-5.8333,110.4167,Indonesia,ID,IDN,Jawa Tengah,,10800.0,1360892611
+Tamiang Layang,Tamiang Layang,-2.116,115.1691,Indonesia,ID,IDN,Kalimantan Tengah,minor,10780.0,1360507252
+Kelandis,Kelandis,-8.6595,115.227,Indonesia,ID,IDN,Bali,,10353.0,1360695846
+Haria,Haria,-3.5834,128.6261,Indonesia,ID,IDN,Maluku,,10000.0,1360043988
+Makale,Makale,-3.086,119.8469,Indonesia,ID,IDN,Sulawesi Selatan,minor,9960.0,1360576738
+Jantho,Jantho,5.3,95.6333,Indonesia,ID,IDN,Aceh,,9440.0,1360164924
+Tlagasana,Tlagasana,-7.1786,109.5057,Indonesia,ID,IDN,Jawa Tengah,,8786.0,1360739732
+Ranai,Ranai,3.9371,108.3837,Indonesia,ID,IDN,Kepulauan Riau,minor,8735.0,1360035725
+Slateng Dua,Slateng Dua,-8.1324,113.9836,Indonesia,ID,IDN,Jawa Timur,minor,8630.0,1360733120
+Kolonodale,Kolonodale,-1.9814,121.3379,Indonesia,ID,IDN,Sulawesi Tengah,minor,3501.0,1360484541
+Maba,Maba,0.7,128.3,Indonesia,ID,IDN,Maluku Utara,minor,2405.0,1360800707
+Sofifi,Sofifi,0.7244,127.5806,Indonesia,ID,IDN,Maluku Utara,admin,2000.0,1360431437
+Galela,Galela,1.8167,127.85,Indonesia,ID,IDN,Maluku Utara,,1628.0,1360398495
+Buton,Buton,4.2155,108.2033,Indonesia,ID,IDN,Kepulauan Riau,,140.0,1360984658
+Pinrang,Pinrang,-3.7861,119.6522,Indonesia,ID,IDN,Sulawesi Selatan,minor,,1360941841
+Bebandem,Bebandem,-8.4295,115.5561,Indonesia,ID,IDN,Bali,minor,,1360542849
+Biak,Biak,-1.18,136.08,Indonesia,ID,IDN,Papua,minor,,1360911386
+Adonara,Adonara,-8.252,123.155,Indonesia,ID,IDN,Nusa Tenggara Timur,,,1360760882
+Kampung Tengah,Kampung Tengah,1.4836,101.9561,Indonesia,ID,IDN,Riau,,,1360731304
